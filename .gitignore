@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*key*.txt
+*serviceAccount*.json
+
+# Temporary files
+*.tmp
+*.log
+
+# Generated encrypted files
+*.bin
+*.db
